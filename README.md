@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm JohnMartinezZZ52 🪐
 
-<!--
-**JohnMartinezZZ52/JohnMartinezZZ52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · native Polish, learning Catalan
 
-Here are some ideas to get you started:
+**Any fun fact?**
+I name my servers after Greek gods.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a computer science student. Curious developer, occasional writer. Based in New York, United States.
+
+**What do you work with?**
+Rust & WebAssembly, Ruby, Rust, C, Python & PyTorch, Kotlin.
+
+**What are you working on right now?**
+Around New York, United States; Exploring web performance.
+
+**What do you do outside of code?**
+Enjoys running and dogs. Weekends are for side projects and long walks.
+
+_Have a good one!_
